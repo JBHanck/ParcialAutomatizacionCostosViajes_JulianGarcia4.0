@@ -123,3 +123,4 @@ int main() {
     return 0;
 }
 // Nota : Estubo entretenido hacerlo, espero que le guste profe :), perooooo no me acuerdo de aver vissto tablas en clase XD
+// ..
